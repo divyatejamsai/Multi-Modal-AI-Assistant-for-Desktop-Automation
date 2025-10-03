@@ -69,7 +69,6 @@ Voice Mode:
 | Available in EXE form     | ✅ Yes           | ❌ No                  |
 | Internet Required         | Yes (some tasks) | Yes (API-based)        |
 | Edge TTS Voice            | Yes              | Yes                    |
-| Wake Word Support         | Coming soon      | Coming soon            |
 
 ⚠️ Important Notes
 -------------------
@@ -107,14 +106,3 @@ ko-KR-SoonBokNeural (Korean, expressive)
 
 📌 Full list: Use command edge-tts --list-voices > voices.txt
 
-🎉 Final Note
--------------
-Thanks for trying out my AI assistant. Your support helps me grow.
-Enjoy chatting with your new anime-style digital buddy!
-
-
-
-
-IMPORTANT IMFORMATION----
-
-"Due to the previous update of Spotify my AI is unable to play song on Spotify but it can search the song and you will need to pess play button "
